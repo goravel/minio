@@ -12,22 +12,11 @@
     "automerge": true
   },
   "schedule": [
-    "* 0-3 * * 1"
+    "* 0-3 1 * *"
   ],
   "platformAutomerge": true,
   "postUpdateOptions": [
     "gomodTidy"
-  ],
-  "packageRules": [
-    {
-      "description": "Automerge non-major updates",
-      "matchUpdateTypes": [
-        "minor",
-        "patch"
-      ],
-      "matchCurrentVersion": "!/^0/",
-      "automerge": true
-    }
   ],
   "ignoreDeps": []
 }
